@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Share the City with Care — They Live Here Too</title>
+  <meta name="description" content="Three simple actions, one verified reporting contact and one promise: I will not abandon my pet." />
+  <meta name="theme-color" content="#4935A8" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" id="nav">
+    <a href="#home" class="brand" aria-label="Share the City with Care — home">
+      <svg class="brand__mark" viewBox="0 0 48 48" aria-hidden="true">
+        <path class="brand__blob" d="M24 3c9 0 19 5 20 16 1 10-5 23-18 25C12 46 3 37 4 25 5 12 14 3 24 3z"/>
+        <path class="brand__roof" d="M12 27 L24 16 L36 27" />
+        <circle class="brand__dot" cx="24" cy="31" r="3.2"/>
+      </svg>
+      <span class="brand__name">Share the City<br />with Care</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Main">
+      <a href="#actions" data-i18n="nav.actions">Three actions</a>
+      <a href="#report" data-i18n="nav.report">Report</a>
+      <a href="#quiz" data-i18n="nav.quiz">Quiz</a>
+      <a href="#myths" data-i18n="nav.myths">Myths &amp; Facts</a>
+      <a href="#pledge" data-i18n="nav.pledge">Pledge</a>
+    </nav>
+
+    <div class="nav__tools">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" class="lang__btn" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang__btn" data-lang="az" aria-pressed="false">AZ</button>
+      </div>
+      <a href="#pledge" class="btn btn--pink btn--sm nav__cta" data-i18n="nav.cta">Take the pledge</a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="navLinks" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__glow hero__glow--pink" aria-hidden="true"></div>
+      <div class="hero__glow hero__glow--sky" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="pulse"></span><span data-i18n="hero.eyebrow">A campaign for a city we share</span></p>
+          <h1 class="hero__title">
+            <span class="line"><span class="word" data-i18n="hero.t1">They Live</span></span>
+            <span class="line"><span class="word" data-i18n="hero.t2">Here <em>Too.</em></span></span>
+          </h1>
+          <p class="hero__lead" data-i18n="hero.lead">How we act affects their safety and ours. Three simple actions, one reporting contact and one promise — that’s all it takes to share the city with care.</p>
+          <div class="hero__ctas">
+            <a href="#actions" class="btn btn--lime magnetic"><span data-i18n="hero.cta1">See the three actions</span> <span aria-hidden="true">→</span></a>
+            <a href="#pledge" class="btn btn--ghost magnetic" data-i18n="hero.cta2">Take the pledge</a>
+          </div>
+          <ul class="hero__chips" aria-label="Three actions">
+            <li><a href="#actions" class="chip chip--sky" data-i18n="pill.calm">Keep calm</a></li>
+            <li><a href="#actions" class="chip chip--pink" data-i18n="pill.harm">Do no harm</a></li>
+            <li><a href="#report" class="chip chip--lime" data-i18n="pill.report">Report</a></li>
+          </ul>
+        </div>
+
+        <div class="hero__art" id="heroArt">
+          <div class="shape shape--lavender" data-depth="18"></div>
+          <div class="shape shape--lime" data-depth="-24"></div>
+          <figure class="hero__photo hero__photo--dog" data-depth="10">
+            <img src="https://images.unsplash.com/photo-1742475902575-93375deb9ada?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="3000" height="2000" alt="A calm dog resting outdoors in a city park." data-i18n-alt="alt.dog" />
+          </figure>
+          <figure class="hero__photo hero__photo--cat" data-depth="-14">
+            <img src="https://images.unsplash.com/photo-1737982014710-eba5edbdcd7c?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" width="3000" height="2000" alt="A cat sitting calmly in a city park." data-i18n-alt="alt.cat" />
+          </figure>
+          <div class="badge" aria-hidden="true">
+            <svg viewBox="0 0 200 200">
+              <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" /></defs>
+              <text><textPath href="#circlePath" textLength="486" lengthAdjust="spacing" data-i18n="badge">SHARE THE CITY WITH CARE ✺ THEY LIVE HERE TOO ✺ </textPath></text>
+            </svg>
+            <span class="badge__core">✺</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span data-i18n="marquee">Keep Calm ✺ Do No Harm ✺ Report ✺ I will not abandon my pet ✺</span>
+        <span data-i18n="marquee">Keep Calm ✺ Do No Harm ✺ Report ✺ I will not abandon my pet ✺</span>
+      </div>
+    </div>
+
+    <!-- ============ THREE ACTIONS ============ -->
+    <section class="actions section" id="actions">
+      <div class="container">
+        <div class="actions__head" data-reveal>
+          <div class="section-tag"><span>01</span><span data-i18n="act.tag">Three actions</span></div>
+          <h2 class="h2" data-i18n="act.title">Kindness can <em>keep distance.</em></h2>
+          <p class="lead" data-i18n="act.lead">You never have to touch an animal to be kind to it. These three actions keep encounters calm and safe — for animals and for people.</p>
+        </div>
+
+        <div class="acts">
+          <article class="act act--sky" data-reveal style="--d:0">
+            <span class="act__num">01</span>
+            <h3 class="act__title" data-i18n="a1.t">Keep Calm.</h3>
+            <p class="act__lead" data-i18n="a1.p">Walk past at a steady pace and give animals room to move away.</p>
+            <ul class="act__list">
+              <li data-i18n="a1.l1">Keep a respectful distance</li>
+              <li data-i18n="a1.l2">Avoid sudden movements</li>
+              <li data-i18n="a1.l3">Keep children close and supervised</li>
+            </ul>
+            <span class="act__src" data-i18n="a1.src">Children are at highest risk of dog bites — WHO, 2024</span>
+          </article>
+
+          <article class="act act--pink" data-reveal style="--d:1">
+            <span class="act__num">02</span>
+            <h3 class="act__title" data-i18n="a2.t">Do No Harm.</h3>
+            <p class="act__lead" data-i18n="a2.p">Never chase, provoke, touch or hand-feed unfamiliar animals.</p>
+            <ul class="act__list">
+              <li data-i18n="a2.l1">Don’t chase, tease or throw things</li>
+              <li data-i18n="a2.l2">Don’t touch or hand-feed unfamiliar animals</li>
+              <li data-i18n="a2.l3">If someone provokes an animal, calmly say: “Please don’t. Let’s give it space.”</li>
+            </ul>
+            <span class="act__src" data-i18n="a2.src">Provoked bites often follow attempts to feed or handle animals — WHO, 2024</span>
+          </article>
+
+          <article class="act act--lime" data-reveal style="--d:2">
+            <span class="act__num">03</span>
+            <h3 class="act__title" data-i18n="a3.t">Report.</h3>
+            <p class="act__lead" data-i18n="a3.p">If an animal is injured or mistreated, keep your distance and tell a verified service.</p>
+            <ul class="act__list">
+              <li data-i18n="a3.l1">Don’t try to rescue it alone</li>
+              <li data-i18n="a3.l2">Note where and when you saw it</li>
+              <li data-i18n="a3.l3">Contact the verified reporting service</li>
+            </ul>
+            <a href="#report" class="btn btn--violet btn--sm act__btn"><span data-i18n="a3.btn">See the reporting contact</span> <span aria-hidden="true">↓</span></a>
+          </article>
+        </div>
+
+        <aside class="bite" data-reveal>
+          <span class="bite__icon" aria-hidden="true">+</span>
+          <p><strong data-i18n="bite.t">If someone is bitten:</strong> <span data-i18n="bite.p">wash the wound with soap and running water for 15 minutes, then seek medical care.</span> <span class="bite__src">WHO, 2024</span></p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ============ REPORT ============ -->
+    <section class="report section" id="report">
+      <div class="report__blob" aria-hidden="true"></div>
+      <div class="container report__grid">
+        <div class="report__intro" data-reveal>
+          <div class="section-tag"><span>02</span><span data-i18n="rep.tag">Reporting contact</span></div>
+          <h2 class="h2" data-i18n="rep.title">Know whom to <em>contact.</em></h2>
+          <p class="lead" data-i18n="rep.lead">Not knowing whom to call is one of the biggest barriers to helping. Save the verified contact now, before you need it.</p>
+          <ul class="report__tell">
+            <li><b>1</b><span data-i18n="rep.t1">Where the animal is</span></li>
+            <li><b>2</b><span data-i18n="rep.t2">What you saw — injured or mistreated</span></li>
+            <li><b>3</b><span data-i18n="rep.t3">When you saw it</span></li>
+          </ul>
+        </div>
+
+        <div class="contact-card" data-reveal>
+          <span class="contact-card__badge" data-i18n="rep.badge">Verified contact</span>
+          <div class="contact">
+            <div class="contact__row"><span data-i18n="rep.service">Service</span><b class="placeholder">[Verified reporting service]</b></div>
+            <div class="contact__row"><span data-i18n="rep.phone">Phone</span><b class="placeholder">[Verified phone number]</b></div>
+            <div class="contact__row"><span data-i18n="rep.online">Online</span><b class="placeholder">[Verified reporting form]</b></div>
+            <div class="contact__row"><span data-i18n="rep.hours">Hours</span><b class="placeholder">[Verified hours]</b></div>
+          </div>
+          <p class="contact-card__note" data-i18n="rep.note">We only publish contact details once they are verified. Locally, a public Care Center for Stray Animals was established under the Baku City Executive Power in 2025 (APA, 2025).</p>
+          <p class="contact-card__tip" data-i18n="rep.tip">Keep your distance while you report.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ QUIZ ============ -->
+    <section class="quiz-section section" id="quiz">
+      <div class="container">
+        <div class="quiz" data-reveal>
+          <div class="quiz__side">
+            <div class="section-tag section-tag--light"><span>03</span><span data-i18n="quiz.kicker">Test yourself</span></div>
+            <h2 class="quiz__title" data-i18n="quiz.title">What would you do?</h2>
+            <p data-i18n="quiz.intro">Six everyday situations. Pick the calmest, safest choice.</p>
+            <div class="quiz__meter"><span id="quizMeter"></span></div>
+            <p class="quiz__count" id="quizCount"></p>
+          </div>
+          <div class="quiz__main" id="quizMain" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MYTHS VS FACTS ============ -->
+    <section class="myths section" id="myths">
+      <div class="container myths__grid">
+        <div class="myths__intro" data-reveal>
+          <div class="section-tag"><span>04</span><span data-i18n="myth.tag">Myths vs. Facts</span></div>
+          <h2 class="h2" data-i18n="myth.title">Myth or fact? <em>You</em> decide.</h2>
+          <p class="lead" data-i18n="myth.lead">Common beliefs about kindness, risk and responsibility — checked against WHO and WOAH guidance.</p>
+          <div class="myths__score">
+            <span class="myths__scoreNum" id="mythScore">0</span>
+            <span data-i18n="myth.score">correct answers</span>
+          </div>
+        </div>
+
+        <div class="deck" data-reveal>
+          <div class="deck__card" id="mythCard">
+            <div class="deck__inner">
+              <div class="deck__face deck__front">
+                <span class="deck__count" id="mythCount"></span>
+                <p class="deck__statement" id="mythStatement"></p>
+                <div class="deck__btns">
+                  <button type="button" class="btn btn--violet" data-answer="myth" data-i18n="myth.btnMyth">Myth</button>
+                  <button type="button" class="btn btn--pink" data-answer="fact" data-i18n="myth.btnFact">Fact</button>
+                </div>
+              </div>
+              <div class="deck__face deck__back" aria-live="polite">
+                <span class="deck__verdict" id="mythVerdict"></span>
+                <p class="deck__explain" id="mythExplain"></p>
+                <span class="source" id="mythSource"></span>
+                <button type="button" class="btn btn--lime" id="mythNext" data-i18n="myth.next">Next statement →</button>
+              </div>
+            </div>
+          </div>
+          <div class="deck__dots" id="mythDots" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLEDGE ============ -->
+    <section class="pledge section" id="pledge">
+      <div class="pledge__glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-tag section-tag--light" data-reveal><span>05</span><span data-i18n="pledge.tag">The pledge</span></div>
+        <h2 class="pledge__title" data-reveal>
+          <span data-i18n="pledge.t1">I will not</span>
+          <span data-i18n="pledge.t2"><em>abandon</em></span>
+          <span data-i18n="pledge.t3">my pet.</span>
+        </h2>
+
+        <div class="pledge__grid">
+          <form class="pledge__form" id="pledgeForm" data-reveal novalidate>
+            <p class="lead" data-i18n="pledge.lead">Owned dogs are a common source of free-roaming dogs (WOAH, 2022). If you can no longer look after your pet, arrange care for it — never let it go outside.</p>
+            <label class="field">
+              <span data-i18n="pledge.name">Your first name (optional)</span>
+              <input type="text" id="pledgeName" maxlength="40" autocomplete="given-name" placeholder="e.g. Aysel" data-i18n-ph="pledge.namePh" />
+            </label>
+            <fieldset class="checks">
+              <legend data-i18n="pledge.extra">Add more commitments (optional)</legend>
+              <label class="check"><input type="checkbox" value="c1" /><span data-i18n="pledge.c1">If I can no longer care for my pet, I will arrange care for it.</span></label>
+              <label class="check"><input type="checkbox" value="c2" /><span data-i18n="pledge.c2">I will stay calm and give animals space.</span></label>
+              <label class="check"><input type="checkbox" value="c3" /><span data-i18n="pledge.c3">I will report injured or mistreated animals.</span></label>
+            </fieldset>
+
+            <button type="button" class="hold" id="holdBtn" aria-describedby="holdHint">
+              <svg class="hold__ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" class="hold__track"/><circle cx="50" cy="50" r="46" class="hold__bar" id="holdBar"/></svg>
+              <span class="hold__label" data-i18n="pledge.hold">Hold to sign</span>
+            </button>
+            <p class="hold__hint" id="holdHint" data-i18n="pledge.hint">Press and hold the button (or hold Enter / Space) to make your promise.</p>
+          </form>
+
+          <div class="pledge__card-wrap" data-reveal>
+            <div class="pcard" id="pledgeCard" aria-live="polite">
+              <div class="pcard__placeholder" id="pcardEmpty">
+                <span class="pcard__star" aria-hidden="true">✺</span>
+                <p data-i18n="pledge.empty">Your pledge card will appear here.</p>
+              </div>
+              <div class="pcard__content" id="pcardFull" hidden>
+                <span class="pcard__brand">Share the City with Care</span>
+                <p class="pcard__who" id="pcardWho"></p>
+                <p class="pcard__promise" data-i18n="pledge.promise">I will not abandon my pet.</p>
+                <ul class="pcard__extras" id="pcardExtras"></ul>
+                <p class="pcard__date" id="pcardDate"></p>
+              </div>
+            </div>
+            <div class="pcard__actions" id="pcardActions" hidden>
+              <button type="button" class="btn btn--lime btn--sm" id="downloadCard" data-i18n="pledge.download">Download card</button>
+              <button type="button" class="btn btn--outline btn--sm" id="shareCard" data-i18n="pledge.share">Share</button>
+              <button type="button" class="btn btn--outline btn--sm" id="resetPledge" data-i18n="pledge.again">Start over</button>
+            </div>
+            <p class="pledge__local"><span data-i18n="pledge.local">Pledges signed on this device:</span> <b id="pledgeCount">0</b></p>
+            <p class="pledge__privacy" data-i18n="pledge.privacy">Counted only in your browser. Nothing is sent anywhere.</p>
+          </div>
+        </div>
+      </div>
+      <canvas id="pledgeCanvas" width="1080" height="1350" hidden></canvas>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer__giant" aria-hidden="true">Share the City<br /><em>with Care</em></p>
+      <div class="footer__grid">
+        <div class="footer__col footer__brand">
+          <svg class="brand__mark brand__mark--lg" viewBox="0 0 48 48" aria-hidden="true">
+            <path class="brand__blob" d="M24 3c9 0 19 5 20 16 1 10-5 23-18 25C12 46 3 37 4 25 5 12 14 3 24 3z"/>
+            <path class="brand__roof" d="M12 27 L24 16 L36 27" />
+            <circle class="brand__dot" cx="24" cy="31" r="3.2"/>
+          </svg>
+          <p data-i18n="foot.about">Keep Calm. Do No Harm. Report. A campaign for calm, safe and humane city life — for people and animals alike.</p>
+          <label class="footer__lang">
+            <span data-i18n="foot.lang">Language</span>
+            <select id="langSelect">
+              <option value="en">English</option>
+              <option value="az">Azərbaycanca</option>
+            </select>
+          </label>
+        </div>
+        <nav class="footer__col" aria-label="Footer">
+          <h4 data-i18n="foot.explore">On this page</h4>
+          <a href="#actions" data-i18n="nav.actions">Three actions</a>
+          <a href="#report" data-i18n="nav.report">Report</a>
+          <a href="#quiz" data-i18n="nav.quiz">Quiz</a>
+          <a href="#myths" data-i18n="nav.myths">Myths &amp; Facts</a>
+          <a href="#pledge" data-i18n="nav.pledge">Pledge</a>
+        </nav>
+        <div class="footer__col">
+          <h4 data-i18n="foot.refs">References</h4>
+          <ul class="refs">
+            <li>APA. (2025, April 29). <i>Care Center for Stray Animals established under Baku City Executive Power.</i></li>
+            <li>World Health Organization. (2024, January 12). <i>Animal bites.</i></li>
+            <li>World Organisation for Animal Health. (2022). <i>Terrestrial animal health code: Chapter 7.7. Dog population management.</i></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p data-i18n="foot.note">Health advice comes from the WHO. We do not invent statistics, endorsements or campaign results.</p>
+        <p>© <span id="year">2026</span> Share the City with Care · Team Gatiba</p>
+        <a href="#home" class="totop" data-i18n="foot.top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
