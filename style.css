@@ -597,3 +597,20 @@ body.is-loaded .hero__photo--cat { opacity: 1; scale: 1; }
   .hero__photo--cat { opacity: 1; scale: 1; }
   .marquee__track { animation: none; }
 }
+
+/* =========================================================
+   PAW CURSOR — violet paw normally, pink paw on clickable things
+   ========================================================= */
+@media (pointer: fine) {
+  html, body {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='%234935A8' stroke='%23F8F7FF' stroke-width='1.6'%3E%3Cellipse cx='16' cy='21.5' rx='7.5' ry='6.5'/%3E%3Cellipse cx='6.5' cy='13' rx='3' ry='3.6'/%3E%3Cellipse cx='12.5' cy='7' rx='3' ry='3.8'/%3E%3Cellipse cx='19.5' cy='7' rx='3' ry='3.8'/%3E%3Cellipse cx='25.5' cy='13' rx='3' ry='3.6'/%3E%3C/g%3E%3C/svg%3E") 16 6, auto;
+  }
+
+  a, button, label, select, summary,
+  input[type="checkbox"], input[type="range"], [role="tab"] {
+    cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='%23FF78C8' stroke='%23F8F7FF' stroke-width='1.6'%3E%3Cellipse cx='16' cy='21.5' rx='7.5' ry='6.5'/%3E%3Cellipse cx='6.5' cy='13' rx='3' ry='3.6'/%3E%3Cellipse cx='12.5' cy='7' rx='3' ry='3.8'/%3E%3Cellipse cx='19.5' cy='7' rx='3' ry='3.8'/%3E%3Cellipse cx='25.5' cy='13' rx='3' ry='3.6'/%3E%3C/g%3E%3C/svg%3E") 16 6, pointer;
+  }
+
+  /* keep the normal text cursor where people type */
+  input[type="text"], textarea { cursor: text; }
+}
